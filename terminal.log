@@ -17,3 +17,73 @@ PSRemotingProtocolVersion: 2.3
 SerializationVersion: 1.1.0.1
 **********************
 Transcript started, output file is terminal.log
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) python search.py
+Content: the invitation goes out. Prepared by Prarthana Mishra, Speaker Curation Team · Page 2
+------------------------------------------------------------
+
+Search topic (q to quit): q
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) clear
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) echo "# ContentFinder-in-pdf" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+>> ParameterBinding(Out-File): name="InputObject"; value="# ContentFinder-in-pdf"
+Initialized empty Git repository in C:/Users/ACER/Desktop/problem introduced by DK sir/.git/
+
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 README.md
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) git branch -M main
+git remote add origin https://github.com/Callmechalise/ContentFinder-in-pdf.git
+
+
+
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) git push -u origin main
+
+
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) clear
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) git push -u origin main
+
+branch 'main' set up to track 'origin/main'.
+Everything up-to-date
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) clear
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) git commit -m "initial commit "
+        extractor.py
+        inspectembedding.py
+        search.py
+        terminal.log
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) git add .
+
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) git commit -m "initial commit "
+
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) git push
+
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) clear
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) python .\search.py
+li public health and nutrition activist, social entrepreneur. • Co-founder and CEO of Social Changemakers and In
+novators (SOCHAI). • Featured in BBC's 100 Women list in 2019. • Developed Nutribeads, a wearable bracelet that
+helps mothers remember essential infant nutrition practices. • Worked on
+------------------------------------------------------------
+
+Search topic (q to quit): q
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) python .\search.py
+
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
+(.venv) clear
+PS C:\Users\ACER\Desktop\problem introduced by DK sir>
