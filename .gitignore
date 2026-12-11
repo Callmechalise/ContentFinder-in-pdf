@@ -1,1 +1,5 @@
 /pdfs
+/extracted/chunks.json
+/extracted/documents.json
+/extracted/embedding_metadata.json
+/extracted/embeddings.npz
